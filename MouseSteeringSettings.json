@@ -1,0 +1,23 @@
+{
+    "Resolution":
+    {
+        "x":1920,
+        "y":1080
+    },
+    "Deadzone":
+    {
+        "Offset":0.1,
+        "Farbe":"#000000",
+        "Breite":10
+    },
+        "MouseIndicator":
+    {
+        "Farbe":"#ff0000",
+        "Breite":5
+    },
+    "Keybinds":
+    {
+        "Ausblenden":"x",
+        "Stoppen":"y"
+    }
+}
